@@ -1,0 +1,7 @@
+{
+  "game_mode": "single_player",
+  "host_ip": "localhost",
+  "port": 12345,
+  "sound_enabled": false,
+  "countdown_timer": 5
+}
